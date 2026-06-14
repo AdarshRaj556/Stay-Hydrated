@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hydration Companion</string>
+    <string name="notification_channel_name">Hydration Reminders</string>
+    <string name="notification_channel_desc">Gentle reminders to drink water</string>
+    <string name="notification_title">Hydration Check 💧</string>
+    <string name="action_just_now">Just Now</string>
+    <string name="action_30_min_ago">30 Min Ago</string>
+    <string name="action_1_hour_ago">1 Hour Ago</string>
+    <string name="action_ignore">Ignore</string>
+    <string name="daily_goal_label">Daily Goal</string>
+    <string name="intake_today_label">Today\'s Intake</string>
+    <string name="last_drink_label">Last Drink</string>
+    <string name="streak_label">Streak</string>
+    <string name="permission_usage_title">Usage Access Required</string>
+    <string name="permission_usage_desc">This app monitors which app is active so reminders appear at the right moment — not randomly.</string>
+    <string name="permission_notification_title">Notification Permission</string>
+    <string name="permission_notification_desc">Required to show gentle hydration reminders.</string>
+    <string name="onboarding_headline">Your Smart Hydration Companion</string>
+    <string name="onboarding_body">Reminders only appear when you\'re already using your phone — never out of the blue.</string>
+    <string name="widget_description">Quick hydration tracker with one-tap logging</string>
+    <string name="timeline_title">Today\'s Log</string>
+    <string name="bottles_title">My Bottles</string>
+    <string name="export_title">Export &amp; Backup</string>
+    <string name="battery_opt_title">Background Reminders</string>
+    <string name="battery_opt_desc">Battery optimization may stop reminders. Tap to whitelist this app so reminders always work.</string>
+</resources>

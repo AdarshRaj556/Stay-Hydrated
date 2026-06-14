@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.hydrationcompanion.app-debug-67:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.hydrationcompanion.app-main-69:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.hydrationcompanion.app-debug-67:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.hydrationcompanion.app-main-69:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.hydrationcompanion.app-debug-67:/layout_widget_hydration.xml.flat",
+        "source": "com.hydrationcompanion.app-main-69:/layout/widget_hydration.xml"
+    },
+    {
+        "merged": "com.hydrationcompanion.app-debug-67:/xml_hydration_widget_info.xml.flat",
+        "source": "com.hydrationcompanion.app-main-69:/xml/hydration_widget_info.xml"
+    },
+    {
+        "merged": "com.hydrationcompanion.app-debug-67:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.hydrationcompanion.app-main-69:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.hydrationcompanion.app-debug-67:/xml_file_paths.xml.flat",
+        "source": "com.hydrationcompanion.app-main-69:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.hydrationcompanion.app-debug-67:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.hydrationcompanion.app-main-69:/drawable/ic_launcher_background.xml"
+    }
+]

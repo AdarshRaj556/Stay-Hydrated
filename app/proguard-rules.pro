@@ -1,0 +1,2 @@
+-keep class com.hydrationcompanion.data.entity.** { *; }
+-keepattributes *Annotation*

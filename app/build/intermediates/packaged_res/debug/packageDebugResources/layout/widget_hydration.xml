@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:padding="12dp">
+
+    <!-- Title row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/widget_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="💧 Hydration"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:textColor="#0288D1" />
+
+        <TextView
+            android:id="@+id/widget_percent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="0%"
+            android:textSize="13sp"
+            android:textColor="#0288D1"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Intake text -->
+    <TextView
+        android:id="@+id/widget_intake"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="0ml / 2500ml"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginTop="2dp" />
+
+    <!-- Progress bar -->
+    <ProgressBar
+        android:id="@+id/widget_progress"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginTop="4dp"
+        android:progress="0"
+        android:max="100"
+        android:progressTint="#4FC3F7"
+        android:progressBackgroundTint="#DCEEFD" />
+
+    <!-- Quick-add buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp"
+        android:weightSum="3">
+
+        <Button
+            android:id="@+id/widget_btn_100"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="+100ml"
+            android:textSize="11sp"
+            android:backgroundTint="#B3E5FC"
+            android:textColor="#0288D1" />
+
+        <Button
+            android:id="@+id/widget_btn_250"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="+250ml"
+            android:textSize="11sp"
+            android:backgroundTint="#B3E5FC"
+            android:textColor="#0288D1" />
+
+        <Button
+            android:id="@+id/widget_btn_500"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:text="+500ml"
+            android:textSize="11sp"
+            android:backgroundTint="#B3E5FC"
+            android:textColor="#0288D1" />
+    </LinearLayout>
+
+</LinearLayout>
